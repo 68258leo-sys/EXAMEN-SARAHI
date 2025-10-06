@@ -1,4 +1,3 @@
-# clases/areas.py
 import math
 
 class Areas:
@@ -29,6 +28,6 @@ class Areas:
         radio = float(input("Ingrese el radio del círculo: "))
         return self.area_circulo(radio)
 
-    # Mostrar resultado
+
     def mostrar_resultado(self, nombre: str, valor: float) -> None:
         print(f"Área de {nombre}: {valor:.4f}")
